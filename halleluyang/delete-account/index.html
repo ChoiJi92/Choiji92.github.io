@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>할렐루양 - 나와 동행하는 예수님 계정 삭제</title>
+<meta name="description" content="할렐루양 - 나와 동행하는 예수님 앱의 계정과 데이터를 삭제하는 방법. 개발자 Choi Jihoon.">
+<link rel="icon" href="../../img/halleluyang.png">
+<!-- Google Play 데이터 보안 양식의 계정 삭제 링크. 검사기가 스크립트 없이 읽도록 본문은 전부 HTML에 둔다 -->
+<style>
+  @font-face { font-family: Neo; src: url(../../join/NeoDunggeunmo.ttf) format("truetype"); font-display: swap; }
+  :root {
+    --bg: #EAF5FD; --card: #FFFFFF; --text: #15171A; --muted: #4A5460; --line: #E3E8ED; --chip: #EEF1F4; --accent: #2F6FB0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0F1720; --card: #18222D; --text: #EEF2F6; --muted: #A9B4C0; --line: #2A3643; --chip: #22303D; --accent: #8EC2F2; }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", sans-serif;
+    font-size: 16px; line-height: 1.65; -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 16px calc(40px + env(safe-area-inset-bottom)); }
+  .card { background: var(--card); border-radius: 24px; padding: 28px 22px; margin-bottom: 16px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-family: Neo, sans-serif; font-size: 18px; }
+  .brand img { width: 36px; height: 36px; border-radius: 9px; }
+  .lang { margin-left: auto; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 14px; color: var(--accent); text-decoration: none; }
+  h1 { font-size: 26px; line-height: 1.35; margin: 20px 0 12px; letter-spacing: -0.3px; word-break: keep-all; }
+  h2 { font-size: 18px; margin: 28px 0 8px; padding-top: 20px; border-top: 1px solid var(--line); word-break: keep-all; }
+  .meta { background: var(--chip); border-radius: 14px; padding: 12px 16px; margin: 0 0 16px; }
+  .meta p { margin: 0; }
+  p, li { word-break: keep-all; }
+  ol, ul { padding-left: 22px; margin: 8px 0; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); }
+  .warn { font-weight: 700; }
+</style>
+</head>
+<body>
+<main>
+  <article class="card">
+    <div class="brand"><img src="../../img/halleluyang.png" alt=""><span>할렐루양</span><a class="lang" href="#en">English</a></div>
+    <h1>할렐루양 - 나와 동행하는 예수님 계정 삭제</h1>
+    <div class="meta">
+      <p>개발자: Choi Jihoon</p>
+      <p>문의: <a href="mailto:ieum.studio.support@gmail.com">ieum.studio.support@gmail.com</a></p>
+    </div>
+    <p>할렐루양 - 나와 동행하는 예수님 앱의 계정과 계정에 저장된 데이터를 삭제하는 방법이에요. <span class="warn">삭제하면 되돌릴 수 없어요.</span></p>
+
+    <h2>앱에서 삭제하기</h2>
+    <ol>
+      <li>앱을 열고 오늘 탭 오른쪽 위 톱니바퀴를 눌러 설정으로 가요.</li>
+      <li>설정 맨 아래의 계정 삭제를 눌러요.</li>
+      <li>“계정을 삭제할까요?” 창에서 계정 삭제를 누르고, 로그인했던 Google 또는 Apple 계정으로 한 번 더 확인해요.</li>
+      <li>“계정을 삭제했어요”가 나오면 끝이에요. 서버에 남은 기록은 바로 자동으로 지워져요.</li>
+    </ol>
+
+    <h2>앱 없이 삭제 요청하기</h2>
+    <p><a href="mailto:ieum.studio.support@gmail.com">ieum.studio.support@gmail.com</a>으로 메일을 보내 주세요. 제목에 “할렐루양 계정 삭제”라고 적고, 로그인한 방법과 그 계정의 이메일 주소, 닉네임이 있다면 닉네임을 적어 주세요. 본인 확인 뒤 지체 없이 삭제하고 결과를 메일로 알려 드려요.</p>
+
+    <h2>삭제되는 데이터</h2>
+    <ul>
+      <li>로그인 계정 정보: 계정 식별자, 이메일</li>
+      <li>달란트와 내역, 옷과 소품 같은 꾸미기, 말씀 모음과 책갈피, 게임 진행 상황</li>
+      <li>말씀 묵상, 돌아보기 리포트, 말씀 수첩, 설교 노트와 녹음 파일</li>
+      <li>소그룹, 모두의 기도, 모두의 공간에 남긴 닉네임, 프로필, 올린 글과 사진, 함께 기도와 응원과 하트 기록</li>
+      <li>문의 대화, 앱 안 설문 답, 친구 초대와 쿠폰 기록</li>
+      <li>알림 설정과 기기 알림 토큰</li>
+      <li>이용 통계 도구 Mixpanel의 사용자 프로필</li>
+    </ul>
+
+    <h2>남는 데이터와 보관 기간</h2>
+    <ul>
+      <li>기도제목과 감사: 처음부터 폰에만 저장돼서 계정을 삭제해도 폰에 남아요. 앱을 지우면 함께 지워져요.</li>
+      <li>이용 기록: 어떤 기능을 썼는지에 대한 기록은 수집일로부터 2년 뒤 자동으로 지워져요.</li>
+      <li>운영 기록: 삭제된 계정 표시와 신고, 이용 제한 기록은 부정 이용을 막기 위해 닉네임과 글 없이 계정 식별자만 보관하고, 목적이 끝나면 지워요.</li>
+      <li>결제 기록: 구독과 구매 내역은 Google Play와 Apple이 관리하고, 결제 확인 서비스 RevenueCat에도 남아요. 지우려면 위 메일로 요청해 주세요.</li>
+    </ul>
+  </article>
+
+  <article class="card" id="en" lang="en">
+    <h1>Delete your Halleluyang - Walk with Jesus account</h1>
+    <div class="meta">
+      <p>Developer: Choi Jihoon</p>
+      <p>Contact: <a href="mailto:ieum.studio.support@gmail.com">ieum.studio.support@gmail.com</a></p>
+    </div>
+    <p>This page explains how to delete your account in the Halleluyang - Walk with Jesus app and the data stored with it. <span class="warn">Deletion cannot be undone.</span></p>
+
+    <h2>Delete in the app</h2>
+    <ol>
+      <li>Open the app and tap the gear icon at the top right of the Today tab.</li>
+      <li>Scroll to the bottom of Settings and tap Delete account.</li>
+      <li>Tap Delete account in the confirmation dialog, then confirm again with the Google or Apple account you signed in with.</li>
+      <li>When you see “Account deleted”, you're done. Data on our servers is deleted automatically right away.</li>
+    </ol>
+
+    <h2>Request deletion without the app</h2>
+    <p>Email <a href="mailto:ieum.studio.support@gmail.com">ieum.studio.support@gmail.com</a> with the subject “Halleluyang account deletion”. Include how you signed in, the email address of that account, and your nickname if you have one. After verifying your identity, we delete your account without delay and confirm by email.</p>
+
+    <h2>Data that is deleted</h2>
+    <ul>
+      <li>Sign-in account information: account ID and email</li>
+      <li>Talents and their history, outfits and items, saved verses and bookmarks, game progress</li>
+      <li>Bible reflections, Look back reports, verse notebook, sermon notes and recordings</li>
+      <li>Your nickname, profile, posts and photos, and prayer, cheer and heart records in groups, Everyone's prayers and Everyone's spaces</li>
+      <li>Support conversations, in-app survey answers, invite and coupon records</li>
+      <li>Notification settings and device push tokens</li>
+      <li>Your user profile in our analytics tool, Mixpanel</li>
+    </ul>
+
+    <h2>Data that is kept, and for how long</h2>
+    <ul>
+      <li>Prayer requests and thanks are stored only on your phone and stay there after account deletion. They are removed when you uninstall the app.</li>
+      <li>Usage logs about which features were used are deleted automatically two years after collection.</li>
+      <li>A deleted-account marker and report or restriction records are kept with only the account ID, without nickname or posts, to prevent abuse, and are deleted when no longer needed.</li>
+      <li>Purchase and subscription history is managed by Google Play and Apple and is also kept by our payment verification service, RevenueCat. Email us to request its deletion.</li>
+    </ul>
+  </article>
+</main>
+</body>
+</html>
