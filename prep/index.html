@@ -29,6 +29,7 @@
   .shots { display:flex; gap:10px; overflow-x:auto; margin:22px -22px 4px; padding:0 22px 6px; scroll-snap-type:x proximity; scroll-padding-inline:22px; scrollbar-width:none; }
   .shots::-webkit-scrollbar { display:none; } .shots img { flex:none; width:168px; height:auto; border-radius:20px; scroll-snap-align:start; background:var(--chip); }
   .links { display:flex; flex-wrap:wrap; gap:4px 18px; margin:20px 0 0; padding-top:18px; border-top:1px solid var(--line); }
+  .get { display:inline-flex; align-items:center; gap:8px; min-height:48px; margin:10px 0 0; padding:0 20px 0 16px; border-radius:14px; background:var(--accent); color:var(--card); font-weight:700; text-decoration:none; } .get svg { width:20px; height:20px; margin-top:-2px; flex:none; }
 </style>
 </head>
 <body>
@@ -37,6 +38,7 @@
     <div class="brand"><img src="../img/prep.png" alt=""><span>프렙</span><a class="lang" href="#en">English</a></div>
     <h1>프렙 - 몇 시부터 준비하지</h1>
     <p>도착할 시간만 알려 주면 기상, 준비, 출발 알람을 한 번에 맞춰 드려요.</p>
+    <a class="get" href="https://apps.apple.com/app/id6850643050"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>App Store에서 받기</a>
     <div class="shots" tabindex="0" role="group" aria-label="앱 화면">
       <img src="../img/prep/ko-1.jpg" alt="몇 시부터 준비하지? 출발 시각을 계산해 주는 화면" width="479" height="1040">
       <img src="../img/prep/ko-2.jpg" alt="기상, 준비, 출발 알람을 한 번에 맞춘 화면" width="479" height="1040">
@@ -45,6 +47,8 @@
       <img src="../img/prep/ko-5.jpg" alt="나가면 탈 버스를 알려 주는 화면" width="479" height="1040" loading="lazy">
       <img src="../img/prep/ko-6.jpg" alt="늦었을 때 다시 계산해 주는 화면" width="479" height="1040" loading="lazy">
       <img src="../img/prep/ko-7.jpg" alt="비 오기 전날 밤에 알려 주는 화면" width="479" height="1040" loading="lazy">
+      <img src="../img/prep/ko-8.jpg" alt="근무표 사진으로 한 달 알람을 맞춘 화면" width="479" height="1040" loading="lazy">
+      <img src="../img/prep/ko-9.jpg" alt="내일 아침 9시에 회의 있어라고 적으면 알람 시간이 나오는 화면" width="479" height="1040" loading="lazy">
     </div>
     <h2>알람 세 개를 한 번에</h2>
     <p>기상, 준비 시작, 출발 알람을 한꺼번에 맞춰요. 출근처럼 매주 같은 일정은 요일을 골라 반복해요.</p>
@@ -54,7 +58,7 @@
     <p>타는 곳을 정해 두면 버스는 실시간으로, 지하철은 시간표로 다음 차를 알려 줘요. 한국에서 쓸 수 있어요.</p>
     <h2>늦어도 다시 계산</h2>
     <p>시작이 늦었으면 어떤 준비를 줄이면 되는지 보여 줘요.</p>
-    <p class="muted">로그인하지 않아도 쓸 수 있어요. 아이폰은 iOS 26 이상이 필요해요. 지금 출시를 준비하고 있어요.</p>
+    <p class="muted">로그인하지 않아도 쓸 수 있어요. 아이폰은 iOS 26 이상이 필요해요.</p>
     <nav class="links" aria-label="안내"><a href="support/">도움말과 문의</a><a href="privacy/">개인정보 처리방침</a><a href="terms/">이용약관</a><a href="delete-account/">계정 삭제</a></nav>
     <p class="muted">개발자: Choi Jihoon (이음) · <a href="mailto:ieum.studio.support@gmail.com">ieum.studio.support@gmail.com</a></p>
   </article>
@@ -62,6 +66,7 @@
   <article class="card" id="en" lang="en">
     <h1>Prep: When to Get Ready</h1>
     <p>Tell Prep when you need to be there and it sets your wake-up, get-ready and leave alarms in one go.</p>
+    <a class="get" href="https://apps.apple.com/app/id6850643050"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Get it on the App Store</a>
     <div class="shots" tabindex="0" role="group" aria-label="App screens">
       <img src="../img/prep/en-1.jpg" alt="Prep screen 1" width="479" height="1040" loading="lazy">
       <img src="../img/prep/en-2.jpg" alt="Prep screen 2" width="479" height="1040" loading="lazy">
@@ -79,7 +84,7 @@
     <p>Choose your stop, and Prep shows your next bus in real time and your next subway from the timetable.</p>
     <h2>Running late? It works it out again</h2>
     <p>If you start late, Prep shows which steps to shorten.</p>
-    <p class="muted">You can use Prep without signing in. On iPhone, it requires iOS 26 or later. We're getting ready to launch.</p>
+    <p class="muted">You can use Prep without signing in. On iPhone, it requires iOS 26 or later.</p>
     <nav class="links" aria-label="More"><a href="support/#en">Help and contact</a><a href="privacy/">Privacy Policy (Korean)</a><a href="terms/">Terms of Use (Korean)</a><a href="delete-account/#en">Delete account</a></nav>
     <p class="muted">Developer: Choi Jihoon (Ieum) · <a href="mailto:ieum.studio.support@gmail.com">ieum.studio.support@gmail.com</a></p>
   </article>

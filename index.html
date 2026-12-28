@@ -127,6 +127,7 @@ footer a { color: var(--ink); }
   .icons li:nth-child(3) { animation-delay: 0.16s; }
   .icons li:nth-child(4) { animation-delay: 0.2s; }
   .icons li:nth-child(5) { animation-delay: 0.24s; }
+  .icons li:nth-child(6) { animation-delay: 0.28s; }
   .dock { animation-delay: 0.3s; }
   @keyframes pop { from { opacity: 0; transform: scale(0.88); } }
 }
@@ -159,11 +160,12 @@ footer a { color: var(--ink); }
       <h1 id="hello">하루를 잇는<br>작은 앱을 만들어요</h1>
       <p class="lead">생각한 앱을 기획부터 출시까지 혼자 만들고, 만드는 이야기는 스레드에 올려요.</p>
       <p class="lead-en">Small apps for everyday moments, made by one person in Korea.</p>
-      <p class="news"><span class="dot" aria-hidden="true"></span>11월에 도쿠도쿠 마을과 뭐해?가 나왔어요</p>
+      <p class="news"><span class="dot" aria-hidden="true"></span>12월에 프렙이 나왔어요</p>
     </section>
 
     <nav aria-label="만든 앱">
       <ul class="icons">
+        <li><a href="#prep"><img src="img/prep.png" alt="" width="64" height="64"><span class="badge" aria-hidden="true">N</span><span class="label">프렙</span><span class="sr">새로 나옴</span></a></li>
         <li><a href="#dokudoku"><img src="img/apps/dokudoku-icon.jpg" alt="" width="64" height="64"><span class="badge" aria-hidden="true">N</span><span class="label">도쿠도쿠</span><span class="sr">새로 나옴</span></a></li>
         <li><a href="#mwohae"><img src="img/apps/mwohae-icon.jpg" alt="" width="64" height="64"><span class="badge" aria-hidden="true">N</span><span class="label">뭐해?</span><span class="sr">새로 나옴</span></a></li>
         <li><a href="#halleluyang"><img src="img/apps/halleluyang-icon.jpg" alt="" width="64" height="64"><span class="label">할렐루양</span></a></li>
@@ -191,9 +193,30 @@ footer a { color: var(--ink); }
     <section id="apps" aria-labelledby="apps-title">
       <div class="sheet-head">
         <h2 id="apps-title">만든 앱</h2>
-        <span class="count">5개</span>
+        <span class="count">6개</span>
       </div>
       <ol class="apps">
+        <li class="app" id="prep">
+          <div class="app-head">
+            <img src="img/prep.png" alt="" width="56" height="56">
+            <div>
+              <h3>프렙<span class="new"><span class="dot" aria-hidden="true"></span>새로 나옴</span></h3>
+              <p class="sub">몇 시부터 준비하지</p>
+            </div>
+          </div>
+          <p class="desc">도착할 시간만 알려 주면 기상, 준비, 출발 알람을 한 번에 맞춰 드려요. 나가면 탈 버스와 지하철도 알려 줘요.</p>
+          <p class="en">Wake-up, get-ready and leave alarms from your arrival time.</p>
+          <div class="shots">
+            <img src="img/prep/ko-1.jpg" alt="프렙 화면 1" width="479" height="1040" loading="lazy">
+            <img src="img/prep/ko-2.jpg" alt="프렙 화면 2" width="479" height="1040" loading="lazy">
+            <img src="img/prep/ko-3.jpg" alt="프렙 화면 3" width="479" height="1040" loading="lazy">
+            <img src="img/prep/ko-4.jpg" alt="프렙 화면 4" width="479" height="1040" loading="lazy">
+          </div>
+          <div class="stores">
+            <a class="store" href="https://apps.apple.com/app/id6850643050"><svg class="ic ic-apple" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-apple"/></svg>App Store</a>
+          </div>
+          <p class="meta"><span>2026년 12월 출시</span><a href="prep/support/">지원</a><a href="prep/privacy/">개인정보처리방침</a></p>
+        </li>
         <li class="app" id="dokudoku">
           <div class="app-head">
             <img src="img/apps/dokudoku-icon.jpg" alt="" width="56" height="56">
